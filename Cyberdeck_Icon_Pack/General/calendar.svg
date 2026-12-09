@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_calendar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_calendar)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <rect x="52" y="60" width="152" height="140" rx="22" fill="#FFFFFF"/><rect x="52" y="60" width="152" height="44" rx="18" fill="#991B1B"/><rect x="88" y="46" width="16" height="28" rx="8" fill="#FFFFFF"/><rect x="152" y="46" width="16" height="28" rx="8" fill="#FFFFFF"/><rect x="84" y="126" width="28" height="28" rx="6" fill="#EF4444"/><rect x="128" y="126" width="44" height="14" rx="7" fill="#CBD5E1"/><rect x="128" y="152" width="44" height="14" rx="7" fill="#CBD5E1"/>
+</svg>

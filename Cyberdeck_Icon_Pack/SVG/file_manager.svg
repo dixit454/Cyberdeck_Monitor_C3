@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_file_manager" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_file_manager)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <path d="M48 82 C48 68 58 60 72 60 H108 L124 80 H186 C198 80 208 90 208 102 V178 C208 190 198 200 186 200 H70 C58 200 48 190 48 178 Z" fill="#FEF3C7"/><rect x="48" y="96" width="160" height="104" rx="18" fill="#FFFFFF"/><rect x="76" y="128" width="104" height="14" rx="7" fill="#F59E0B"/><rect x="76" y="156" width="72" height="14" rx="7" fill="#FBBF24"/>
+</svg>

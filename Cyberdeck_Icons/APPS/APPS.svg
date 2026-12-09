@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg_apps" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="shine_apps" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#bg_apps)"/>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#shine_apps)"/>
+  <rect x="13" y="13" width="230" height="230" rx="49" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+  
+          <rect x="50" y="50" width="68" height="68" rx="18" fill="#22D3EE"/>
+          <rect x="138" y="50" width="68" height="68" rx="18" fill="#FACC15"/>
+          <rect x="50" y="138" width="68" height="68" rx="18" fill="#34D399"/>
+          <rect x="138" y="138" width="68" height="68" rx="18" fill="#FB7185"/>
+          <circle cx="84" cy="84" r="13" fill="#FFFFFF" fill-opacity="0.90"/>
+          <rect x="157" y="69" width="30" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.90"/>
+          <polygon points="84,155 101,187 67,187" fill="#FFFFFF" fill-opacity="0.90"/>
+          <rect x="155" y="164" width="34" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.92"/>
+        
+</svg>

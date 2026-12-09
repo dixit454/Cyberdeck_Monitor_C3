@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_cpu_monitor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_cpu_monitor)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <rect x="72" y="72" width="112" height="112" rx="18" fill="#FFFFFF"/><rect x="96" y="96" width="64" height="64" rx="10" fill="#0284C7"/><path d="M96 46 V72 M128 46 V72 M160 46 V72 M96 184 V210 M128 184 V210 M160 184 V210 M46 96 H72 M46 128 H72 M46 160 H72 M184 96 H210 M184 128 H210 M184 160 H210" stroke="#E0F2FE" stroke-width="12" stroke-linecap="round"/>
+</svg>

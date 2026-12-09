@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_temperature" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_temperature)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <rect x="108" y="48" width="40" height="114" rx="20" fill="#FFFFFF"/><circle cx="128" cy="172" r="38" fill="#FFFFFF"/><rect x="120" y="78" width="16" height="86" rx="8" fill="#EF4444"/><circle cx="128" cy="172" r="22" fill="#EF4444"/>
+</svg>

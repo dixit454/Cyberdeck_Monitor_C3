@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_hermes_agent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_hermes_agent)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <path d="M62 124 C92 78 148 72 198 78 C176 108 156 120 124 126 C158 130 176 142 192 162 C142 174 88 164 62 124 Z" fill="#FFFFFF"/><circle cx="114" cy="126" r="16" fill="#0F172A"/><circle cx="114" cy="126" r="7" fill="#38BDF8"/>
+</svg>

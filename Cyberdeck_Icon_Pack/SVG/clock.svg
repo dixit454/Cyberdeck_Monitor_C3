@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_clock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_clock)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <circle cx="128" cy="128" r="68" fill="#FFFFFF"/><path d="M128 84 V128 L162 148" fill="none" stroke="#0F172A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><circle cx="128" cy="128" r="9" fill="#06B6D4"/>
+</svg>

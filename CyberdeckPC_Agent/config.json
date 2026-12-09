@@ -1,0 +1,8 @@
+{
+  "host": "0.0.0.0",
+  "port": 8765,
+  "auth_token": "cyberdeck-pc-v1",
+  "disk_drive": "C:\\",
+  "poll_interval_sec": 1.5,
+  "nvidia_smi_path": "nvidia-smi"
+}

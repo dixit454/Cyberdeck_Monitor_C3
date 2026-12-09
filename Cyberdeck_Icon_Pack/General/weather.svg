@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_weather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_weather)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <circle cx="152" cy="98" r="34" fill="#FDE047"/><path d="M74 176 H174 A28 28 0 0 0 176 122 A40 40 0 0 0 98 114 A30 30 0 0 0 74 176 Z" fill="#FFFFFF"/>
+</svg>

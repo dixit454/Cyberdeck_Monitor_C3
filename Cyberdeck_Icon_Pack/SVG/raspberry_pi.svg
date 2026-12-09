@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_raspberry_pi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_raspberry_pi)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <circle cx="128" cy="140" r="46" fill="#FFFFFF"/><circle cx="106" cy="134" r="14" fill="#E11D48"/><circle cx="150" cy="134" r="14" fill="#E11D48"/><circle cx="128" cy="164" r="14" fill="#E11D48"/><path d="M128 94 C108 66 82 64 78 82 C98 92 114 94 128 94 Z" fill="#4ADE80"/><path d="M128 94 C148 66 174 64 178 82 C158 92 142 94 128 94 Z" fill="#4ADE80"/>
+</svg>

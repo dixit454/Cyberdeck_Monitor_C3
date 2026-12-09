@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_network_diagnostics" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_network_diagnostics)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <circle cx="128" cy="76" r="22" fill="#FFFFFF"/><circle cx="74" cy="174" r="22" fill="#FFFFFF"/><circle cx="182" cy="174" r="22" fill="#38BDF8"/><path d="M128 98 V130 H74 V152 M128 130 H182 V152" fill="none" stroke="#BAE6FD" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

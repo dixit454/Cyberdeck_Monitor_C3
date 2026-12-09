@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_fan_speed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_fan_speed)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <circle cx="128" cy="128" r="70" fill="none" stroke="#BAE6FD" stroke-width="10"/><path d="M128 128 C128 84 166 72 174 102 C180 124 150 128 128 128 Z" fill="#FFFFFF"/><path d="M128 128 C172 128 184 166 154 174 C132 180 128 150 128 128 Z" fill="#FFFFFF"/><path d="M128 128 C128 172 90 184 82 154 C76 132 106 128 128 128 Z" fill="#FFFFFF"/><path d="M128 128 C84 128 72 90 102 82 C124 76 128 106 128 128 Z" fill="#FFFFFF"/><circle cx="128" cy="128" r="16" fill="#0284C7" stroke="#FFFFFF" stroke-width="6"/>
+</svg>

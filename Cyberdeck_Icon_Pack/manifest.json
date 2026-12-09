@@ -1,0 +1,582 @@
+[
+  {
+    "index": 0,
+    "id": "terminal",
+    "name": "Terminal",
+    "category": "System",
+    "description": "Interactive shell console",
+    "svg": "System/terminal.svg",
+    "png_256": "PNG_256/terminal.png",
+    "png_128": "PNG_128/terminal.png"
+  },
+  {
+    "index": 1,
+    "id": "command_prompt",
+    "name": "Cmd Prompt",
+    "category": "System",
+    "description": "Command line prompt runner",
+    "svg": "System/command_prompt.svg",
+    "png_256": "PNG_256/command_prompt.png",
+    "png_128": "PNG_128/command_prompt.png"
+  },
+  {
+    "index": 2,
+    "id": "file_manager",
+    "name": "File Mgr",
+    "category": "System",
+    "description": "Browse storage and directories",
+    "svg": "System/file_manager.svg",
+    "png_256": "PNG_256/file_manager.png",
+    "png_128": "PNG_128/file_manager.png"
+  },
+  {
+    "index": 3,
+    "id": "settings",
+    "name": "Settings",
+    "category": "System",
+    "description": "System configuration and NVS preferences",
+    "svg": "System/settings.svg",
+    "png_256": "PNG_256/settings.png",
+    "png_128": "PNG_128/settings.png"
+  },
+  {
+    "index": 4,
+    "id": "system_info",
+    "name": "System Info",
+    "category": "System",
+    "description": "MCU hardware and memory overview",
+    "svg": "System/system_info.svg",
+    "png_256": "PNG_256/system_info.png",
+    "png_128": "PNG_128/system_info.png"
+  },
+  {
+    "index": 5,
+    "id": "device_manager",
+    "name": "Device Mgr",
+    "category": "System",
+    "description": "Connected peripherals and buses",
+    "svg": "System/device_manager.svg",
+    "png_256": "PNG_256/device_manager.png",
+    "png_128": "PNG_128/device_manager.png"
+  },
+  {
+    "index": 6,
+    "id": "logs",
+    "name": "Logs",
+    "category": "System",
+    "description": "Event logs and telemetry stream",
+    "svg": "System/logs.svg",
+    "png_256": "PNG_256/logs.png",
+    "png_128": "PNG_128/logs.png"
+  },
+  {
+    "index": 7,
+    "id": "firmware_update",
+    "name": "FW Update",
+    "category": "System",
+    "description": "OTA and flash firmware manager",
+    "svg": "System/firmware_update.svg",
+    "png_256": "PNG_256/firmware_update.png",
+    "png_128": "PNG_128/firmware_update.png"
+  },
+  {
+    "index": 8,
+    "id": "diagnostics",
+    "name": "Diagnostics",
+    "category": "System",
+    "description": "Hardware self-test and probes",
+    "svg": "System/diagnostics.svg",
+    "png_256": "PNG_256/diagnostics.png",
+    "png_128": "PNG_128/diagnostics.png"
+  },
+  {
+    "index": 9,
+    "id": "battery",
+    "name": "Battery",
+    "category": "System",
+    "description": "Power rail and battery gauge",
+    "svg": "System/battery.svg",
+    "png_256": "PNG_256/battery.png",
+    "png_128": "PNG_128/battery.png"
+  },
+  {
+    "index": 10,
+    "id": "cpu_monitor",
+    "name": "CPU Mon",
+    "category": "PC_Monitor",
+    "description": "Processor utilization gauge",
+    "svg": "PC_Monitor/cpu_monitor.svg",
+    "png_256": "PNG_256/cpu_monitor.png",
+    "png_128": "PNG_128/cpu_monitor.png"
+  },
+  {
+    "index": 11,
+    "id": "ram_monitor",
+    "name": "RAM Mon",
+    "category": "PC_Monitor",
+    "description": "System memory usage module",
+    "svg": "PC_Monitor/ram_monitor.svg",
+    "png_256": "PNG_256/ram_monitor.png",
+    "png_128": "PNG_128/ram_monitor.png"
+  },
+  {
+    "index": 12,
+    "id": "gpu_monitor",
+    "name": "GPU Mon",
+    "category": "PC_Monitor",
+    "description": "NVIDIA GPU and VRAM monitor",
+    "svg": "PC_Monitor/gpu_monitor.svg",
+    "png_256": "PNG_256/gpu_monitor.png",
+    "png_128": "PNG_128/gpu_monitor.png"
+  },
+  {
+    "index": 13,
+    "id": "storage_monitor",
+    "name": "SSD Mon",
+    "category": "PC_Monitor",
+    "description": "Drive capacity and SSD usage",
+    "svg": "PC_Monitor/storage_monitor.svg",
+    "png_256": "PNG_256/storage_monitor.png",
+    "png_128": "PNG_128/storage_monitor.png"
+  },
+  {
+    "index": 14,
+    "id": "temperature",
+    "name": "Temp",
+    "category": "PC_Monitor",
+    "description": "Thermal sensor monitor",
+    "svg": "PC_Monitor/temperature.svg",
+    "png_256": "PNG_256/temperature.png",
+    "png_128": "PNG_128/temperature.png"
+  },
+  {
+    "index": 15,
+    "id": "fan_speed",
+    "name": "Fan Speed",
+    "category": "PC_Monitor",
+    "description": "Cooling fan RPM telemetry",
+    "svg": "PC_Monitor/fan_speed.svg",
+    "png_256": "PNG_256/fan_speed.png",
+    "png_128": "PNG_128/fan_speed.png"
+  },
+  {
+    "index": 16,
+    "id": "network_speed",
+    "name": "Net Speed",
+    "category": "PC_Monitor",
+    "description": "Upload and download throughput",
+    "svg": "PC_Monitor/network_speed.svg",
+    "png_256": "PNG_256/network_speed.png",
+    "png_128": "PNG_128/network_speed.png"
+  },
+  {
+    "index": 17,
+    "id": "pc_uptime",
+    "name": "PC Uptime",
+    "category": "PC_Monitor",
+    "description": "Host system continuous runtime",
+    "svg": "PC_Monitor/pc_uptime.svg",
+    "png_256": "PNG_256/pc_uptime.png",
+    "png_128": "PNG_128/pc_uptime.png"
+  },
+  {
+    "index": 18,
+    "id": "performance",
+    "name": "Perf",
+    "category": "PC_Monitor",
+    "description": "System performance benchmark",
+    "svg": "PC_Monitor/performance.svg",
+    "png_256": "PNG_256/performance.png",
+    "png_128": "PNG_128/performance.png"
+  },
+  {
+    "index": 19,
+    "id": "hardware_info",
+    "name": "HW Info",
+    "category": "PC_Monitor",
+    "description": "Motherboard and CPU/GPU specs",
+    "svg": "PC_Monitor/hardware_info.svg",
+    "png_256": "PNG_256/hardware_info.png",
+    "png_128": "PNG_128/hardware_info.png"
+  },
+  {
+    "index": 20,
+    "id": "wifi_scanner",
+    "name": "WiFi Scan",
+    "category": "Network",
+    "description": "Discover nearby 2.4 GHz access points",
+    "svg": "Network/wifi_scanner.svg",
+    "png_256": "PNG_256/wifi_scanner.png",
+    "png_128": "PNG_128/wifi_scanner.png"
+  },
+  {
+    "index": 21,
+    "id": "wifi_connected",
+    "name": "WiFi Link",
+    "category": "Network",
+    "description": "Active wireless connection status",
+    "svg": "Network/wifi_connected.svg",
+    "png_256": "PNG_256/wifi_connected.png",
+    "png_128": "PNG_128/wifi_connected.png"
+  },
+  {
+    "index": 22,
+    "id": "wifi_ap",
+    "name": "WiFi AP",
+    "category": "Network",
+    "description": "CYBERDECK-CFG setup hotspot",
+    "svg": "Network/wifi_ap.svg",
+    "png_256": "PNG_256/wifi_ap.png",
+    "png_128": "PNG_128/wifi_ap.png"
+  },
+  {
+    "index": 23,
+    "id": "bluetooth",
+    "name": "Bluetooth",
+    "category": "Network",
+    "description": "Bluetooth LE subsystem",
+    "svg": "Network/bluetooth.svg",
+    "png_256": "PNG_256/bluetooth.png",
+    "png_128": "PNG_128/bluetooth.png"
+  },
+  {
+    "index": 24,
+    "id": "bluetooth_scanner",
+    "name": "BLE Scan",
+    "category": "Network",
+    "description": "Scan nearby BLE advertisements",
+    "svg": "Network/bluetooth_scanner.svg",
+    "png_256": "PNG_256/bluetooth_scanner.png",
+    "png_128": "PNG_128/bluetooth_scanner.png"
+  },
+  {
+    "index": 25,
+    "id": "network_diagnostics",
+    "name": "Net Diag",
+    "category": "Network",
+    "description": "IP, gateway, DNS and WAN probes",
+    "svg": "Network/network_diagnostics.svg",
+    "png_256": "PNG_256/network_diagnostics.png",
+    "png_128": "PNG_128/network_diagnostics.png"
+  },
+  {
+    "index": 26,
+    "id": "internet_status",
+    "name": "Internet",
+    "category": "Network",
+    "description": "External WAN reachability check",
+    "svg": "Network/internet_status.svg",
+    "png_256": "PNG_256/internet_status.png",
+    "png_128": "PNG_128/internet_status.png"
+  },
+  {
+    "index": 27,
+    "id": "signal_strength",
+    "name": "Signal",
+    "category": "Network",
+    "description": "Wireless RSSI quality bars",
+    "svg": "Network/signal_strength.svg",
+    "png_256": "PNG_256/signal_strength.png",
+    "png_128": "PNG_128/signal_strength.png"
+  },
+  {
+    "index": 28,
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "AI_Assistants",
+    "description": "Local inference runtime (original symbol)",
+    "svg": "AI_Assistants/ollama.svg",
+    "png_256": "PNG_256/ollama.png",
+    "png_128": "PNG_128/ollama.png"
+  },
+  {
+    "index": 29,
+    "id": "opencode",
+    "name": "OpenCode",
+    "category": "AI_Assistants",
+    "description": "AI coding CLI agent (original symbol)",
+    "svg": "AI_Assistants/opencode.svg",
+    "png_256": "PNG_256/opencode.png",
+    "png_128": "PNG_128/opencode.png"
+  },
+  {
+    "index": 30,
+    "id": "hermes_agent",
+    "name": "Hermes",
+    "category": "AI_Assistants",
+    "description": "Autonomous agent relay (original symbol)",
+    "svg": "AI_Assistants/hermes_agent.svg",
+    "png_256": "PNG_256/hermes_agent.png",
+    "png_128": "PNG_128/hermes_agent.png"
+  },
+  {
+    "index": 31,
+    "id": "ai_assistant",
+    "name": "AI Assist",
+    "category": "AI_Assistants",
+    "description": "Conversational AI assistant",
+    "svg": "AI_Assistants/ai_assistant.svg",
+    "png_256": "PNG_256/ai_assistant.png",
+    "png_128": "PNG_128/ai_assistant.png"
+  },
+  {
+    "index": 32,
+    "id": "local_llm",
+    "name": "Local LLM",
+    "category": "AI_Assistants",
+    "description": "On-device neural model engine",
+    "svg": "AI_Assistants/local_llm.svg",
+    "png_256": "PNG_256/local_llm.png",
+    "png_128": "PNG_128/local_llm.png"
+  },
+  {
+    "index": 33,
+    "id": "code_editor",
+    "name": "Code Edit",
+    "category": "AI_Assistants",
+    "description": "Source editor and syntax workspace",
+    "svg": "AI_Assistants/code_editor.svg",
+    "png_256": "PNG_256/code_editor.png",
+    "png_128": "PNG_128/code_editor.png"
+  },
+  {
+    "index": 34,
+    "id": "python",
+    "name": "Python",
+    "category": "AI_Assistants",
+    "description": "Python scripting environment (original symbol)",
+    "svg": "AI_Assistants/python.svg",
+    "png_256": "PNG_256/python.png",
+    "png_128": "PNG_128/python.png"
+  },
+  {
+    "index": 35,
+    "id": "esp32_dev",
+    "name": "ESP32 Dev",
+    "category": "AI_Assistants",
+    "description": "ESP32-C3 embedded SDK and pins",
+    "svg": "AI_Assistants/esp32_dev.svg",
+    "png_256": "PNG_256/esp32_dev.png",
+    "png_128": "PNG_128/esp32_dev.png"
+  },
+  {
+    "index": 36,
+    "id": "raspberry_pi",
+    "name": "SBC / Pi",
+    "category": "AI_Assistants",
+    "description": "Single-board Linux computer (original symbol)",
+    "svg": "AI_Assistants/raspberry_pi.svg",
+    "png_256": "PNG_256/raspberry_pi.png",
+    "png_128": "PNG_128/raspberry_pi.png"
+  },
+  {
+    "index": 37,
+    "id": "ai_model_manager",
+    "name": "Model Mgr",
+    "category": "AI_Assistants",
+    "description": "Manage quantized local AI models",
+    "svg": "AI_Assistants/ai_model_manager.svg",
+    "png_256": "PNG_256/ai_model_manager.png",
+    "png_128": "PNG_128/ai_model_manager.png"
+  },
+  {
+    "index": 38,
+    "id": "games",
+    "name": "Games",
+    "category": "Entertainment",
+    "description": "Arcade and mini-games hub",
+    "svg": "Entertainment/games.svg",
+    "png_256": "PNG_256/games.png",
+    "png_128": "PNG_128/games.png"
+  },
+  {
+    "index": 39,
+    "id": "game_controller",
+    "name": "Gamepad",
+    "category": "Entertainment",
+    "description": "Controller and input hub",
+    "svg": "Entertainment/game_controller.svg",
+    "png_256": "PNG_256/game_controller.png",
+    "png_128": "PNG_128/game_controller.png"
+  },
+  {
+    "index": 40,
+    "id": "steam_library",
+    "name": "Game Lib",
+    "category": "Entertainment",
+    "description": "PC game library (original symbol)",
+    "svg": "Entertainment/steam_library.svg",
+    "png_256": "PNG_256/steam_library.png",
+    "png_128": "PNG_128/steam_library.png"
+  },
+  {
+    "index": 41,
+    "id": "music",
+    "name": "Music",
+    "category": "Entertainment",
+    "description": "Audio synthesizer and player",
+    "svg": "Entertainment/music.svg",
+    "png_256": "PNG_256/music.png",
+    "png_128": "PNG_128/music.png"
+  },
+  {
+    "index": 42,
+    "id": "video",
+    "name": "Video",
+    "category": "Entertainment",
+    "description": "Video playback and streaming",
+    "svg": "Entertainment/video.svg",
+    "png_256": "PNG_256/video.png",
+    "png_128": "PNG_128/video.png"
+  },
+  {
+    "index": 43,
+    "id": "media_player",
+    "name": "Media",
+    "category": "Entertainment",
+    "description": "Multimedia transport controls",
+    "svg": "Entertainment/media_player.svg",
+    "png_256": "PNG_256/media_player.png",
+    "png_128": "PNG_128/media_player.png"
+  },
+  {
+    "index": 44,
+    "id": "photos",
+    "name": "Photos",
+    "category": "Entertainment",
+    "description": "Image viewer and snapshots",
+    "svg": "Entertainment/photos.svg",
+    "png_256": "PNG_256/photos.png",
+    "png_128": "PNG_128/photos.png"
+  },
+  {
+    "index": 45,
+    "id": "gallery",
+    "name": "Gallery",
+    "category": "Entertainment",
+    "description": "Multi-tile media album",
+    "svg": "Entertainment/gallery.svg",
+    "png_256": "PNG_256/gallery.png",
+    "png_128": "PNG_128/gallery.png"
+  },
+  {
+    "index": 46,
+    "id": "retro_gaming",
+    "name": "Retro",
+    "category": "Entertainment",
+    "description": "8-bit pixel arcade launcher",
+    "svg": "Entertainment/retro_gaming.svg",
+    "png_256": "PNG_256/retro_gaming.png",
+    "png_128": "PNG_128/retro_gaming.png"
+  },
+  {
+    "index": 47,
+    "id": "emulator",
+    "name": "Emulator",
+    "category": "Entertainment",
+    "description": "ROM cartridge emulator",
+    "svg": "Entertainment/emulator.svg",
+    "png_256": "PNG_256/emulator.png",
+    "png_128": "PNG_128/emulator.png"
+  },
+  {
+    "index": 48,
+    "id": "browser",
+    "name": "Browser",
+    "category": "General",
+    "description": "Local web portal and HTTP browser",
+    "svg": "General/browser.svg",
+    "png_256": "PNG_256/browser.png",
+    "png_128": "PNG_128/browser.png"
+  },
+  {
+    "index": 49,
+    "id": "calculator",
+    "name": "Calc",
+    "category": "General",
+    "description": "Numeric utility calculator",
+    "svg": "General/calculator.svg",
+    "png_256": "PNG_256/calculator.png",
+    "png_128": "PNG_128/calculator.png"
+  },
+  {
+    "index": 50,
+    "id": "calendar",
+    "name": "Calendar",
+    "category": "General",
+    "description": "Date and schedule tracker",
+    "svg": "General/calendar.svg",
+    "png_256": "PNG_256/calendar.png",
+    "png_128": "PNG_128/calendar.png"
+  },
+  {
+    "index": 51,
+    "id": "clock",
+    "name": "Clock",
+    "category": "General",
+    "description": "NTP synchronized wall clock",
+    "svg": "General/clock.svg",
+    "png_256": "PNG_256/clock.png",
+    "png_128": "PNG_128/clock.png"
+  },
+  {
+    "index": 52,
+    "id": "notes",
+    "name": "Notes",
+    "category": "General",
+    "description": "Quick scratchpad and reminders",
+    "svg": "General/notes.svg",
+    "png_256": "PNG_256/notes.png",
+    "png_128": "PNG_128/notes.png"
+  },
+  {
+    "index": 53,
+    "id": "weather",
+    "name": "Weather",
+    "category": "General",
+    "description": "Forecast and atmospheric conditions",
+    "svg": "General/weather.svg",
+    "png_256": "PNG_256/weather.png",
+    "png_128": "PNG_128/weather.png"
+  },
+  {
+    "index": 54,
+    "id": "camera",
+    "name": "Camera",
+    "category": "General",
+    "description": "Optical capture and lens",
+    "svg": "General/camera.svg",
+    "png_256": "PNG_256/camera.png",
+    "png_128": "PNG_128/camera.png"
+  },
+  {
+    "index": 55,
+    "id": "downloads",
+    "name": "Downloads",
+    "category": "General",
+    "description": "Package and asset transfers",
+    "svg": "General/downloads.svg",
+    "png_256": "PNG_256/downloads.png",
+    "png_128": "PNG_128/downloads.png"
+  },
+  {
+    "index": 56,
+    "id": "applications",
+    "name": "App Grid",
+    "category": "General",
+    "description": "All applications launcher",
+    "svg": "General/applications.svg",
+    "png_256": "PNG_256/applications.png",
+    "png_128": "PNG_128/applications.png"
+  },
+  {
+    "index": 57,
+    "id": "information",
+    "name": "About",
+    "category": "General",
+    "description": "Cyberdeck build and license info",
+    "svg": "General/information.svg",
+    "png_256": "PNG_256/information.png",
+    "png_128": "PNG_128/information.png"
+  }
+]

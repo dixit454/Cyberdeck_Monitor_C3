@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg_cfg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="shine_cfg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#bg_cfg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#shine_cfg)"/>
+  <rect x="13" y="13" width="230" height="230" rx="49" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+  
+          <g fill="#FFFFFF">
+            <rect x="112" y="38" width="32" height="180" rx="10"/>
+            <rect x="38" y="112" width="180" height="32" rx="10"/>
+            <rect x="112" y="38" width="32" height="180" rx="10" transform="rotate(45 128 128)"/>
+            <rect x="112" y="38" width="32" height="180" rx="10" transform="rotate(-45 128 128)"/>
+            <circle cx="128" cy="128" r="62"/>
+          </g>
+          <circle cx="128" cy="128" r="30" fill="#B45309"/>
+          <circle cx="128" cy="128" r="14" fill="#FEF3C7"/>
+        
+</svg>

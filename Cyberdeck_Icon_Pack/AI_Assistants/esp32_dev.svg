@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g_esp32_dev" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="50" fill="url(#g_esp32_dev)" stroke="rgba(255,255,255,0.24)" stroke-width="5"/>
+  <rect x="76" y="76" width="104" height="104" rx="14" fill="#1E293B" stroke="#FFFFFF" stroke-width="8"/><path d="M98 112 L128 96 L158 112 L128 128 Z" fill="#00F5FF"/><rect x="102" y="138" width="52" height="16" rx="6" fill="#FFFFFF"/><path d="M52 100 H76 M52 128 H76 M52 156 H76 M180 100 H204 M180 128 H204 M180 156 H204" stroke="#FCA5A5" stroke-width="11" stroke-linecap="round"/>
+</svg>
